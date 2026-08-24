@@ -1,6 +1,6 @@
 # Roadmap
 
-Current as of August 2026.
+Programmes and optimality notions this library still does not prove (August 2026).
 
 ## In scope now
 

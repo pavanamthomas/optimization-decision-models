@@ -1,14 +1,14 @@
 ---
-name: Correction
-about: A documented failure and the correction that follows from it
+name: Optimality correction
+about: A solver return treated as a proof, and the residual that contradicts it
 title: "[correction] "
 labels: ["correction"]
 ---
 
-## What failed
+## What the solver reported
 
-## Diagnostic or counterexample
+## KKT, dual, or multi-start diagnostic
 
-## Correction (estimator, specification, or interpretation)
+## Correction of claim (local vs global, feasible vs optimal)
 
-## What remains unknown
+## What remains unproved

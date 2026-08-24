@@ -1,14 +1,14 @@
 ---
-name: Limitation
-about: Record a bound on what this laboratory identifies or computes
-title: "[limitation] "
+name: Programme bound
+about: An optimality notion this lab does not prove
+title: "[bound] "
 labels: ["limitation"]
 ---
 
-## What is limited
+## Programme (objective, constraints, convexity)
 
-## Why this is a bound rather than a bug
+## Why solver success is not enough
 
-## What would be required to go further
+## Residual or dual object that already shows the bound
 
-## Related tests or notes
+## What a feasible point does not license

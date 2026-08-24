@@ -1,12 +1,12 @@
 ---
-name: Validation gap
-about: A property that should be checked, or a check that is too weak
-title: "[validation] "
+name: KKT / feasibility gap
+about: A stationarity or constraint check that is too weak
+title: "[check] "
 labels: ["validation"]
 ---
 
 ## Claim that is insufficiently checked
 
-## DGP or identity that would expose the gap
+## Local-min, infeasible, or dual example that would expose the gap
 
-## Proposed check
+## Proposed residual check

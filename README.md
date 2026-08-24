@@ -11,7 +11,7 @@ Related work:
 - Formal statements of programmes and comparative statics in Lean: [lean4-optimization-economics](https://github.com/pavanamthomas/lean4-optimization-economics)
 - Valuation, mean–variance algebra, and risk identities that sometimes appear as inner problems here: [quantitative-finance-models](https://github.com/pavanamthomas/quantitative-finance-models)
 
-## Problem this repository addresses
+## Programme, solver, and what is actually proved
 
 A decision is written as: choose a point in a stated domain to extremize a stated objective subject to stated constraints. The library covers unconstrained smooth programmes, equality- and inequality-constrained nonlinear programmes, linear and 0–1 integer programmes, shortest paths, transportation, finite-horizon dynamic programmes, scenario-based choice under uncertainty, and a sample-average newsvendor with sample size N.
 
