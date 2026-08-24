@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Optimality notions this library does not prove
+    url: https://github.com/pavanamthomas/optimization-decision-models/blob/main/ROADMAP.md
+    about: Global optimality, integer duals, and related programme bounds.
