@@ -28,10 +28,6 @@ env/
 .coverage
 htmlcov/
 .ipynb_checkpoints/
-.cursor/
-.claude/
-.codex/
-.aider*
 .DS_Store
 Thumbs.db
 outputs/figures/*.png
